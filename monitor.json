@@ -1,9 +1,9 @@
 {
- "lastRun": "2026-12-04T03:23:39Z",
+ "lastRun": "2026-12-05T10:58:00Z",
  "pages": {
   "https://rptu.de/en/international/master/prospective-students/master-programs/master-programs-in-english": {
    "program": "rptu-esy",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "9ddebcfdb4b8d2f88181d3795b2da766abfc0012ca45c9cc557acdd560a564ab",
    "dates": [],
@@ -14,7 +14,7 @@
   },
   "https://applymsc.eit.rptu.de/": {
    "program": "rptu-esy",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "648e6821df5b68f47885b32d59ba41c15bd8044cfcaf2fab1f73af122ed7cdb6",
    "dates": [],
@@ -23,7 +23,7 @@
   },
   "https://www.uni-saarland.de/en/study/programmes/master/embedded-systems.html": {
    "program": "saarland-es",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "1dc513d8f378a7095c2cf688306e4a7c6a2d89de4245dcfbf5551ce45f226f48",
    "dates": [],
@@ -34,7 +34,7 @@
   },
   "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/": {
    "program": "saarland-es",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "f947ff28ffd8d64cfb20bba47db4be58952507752e1554036b211b915de8e808",
    "dates": [],
@@ -42,7 +42,7 @@
   },
   "https://www.tum.de/en/studies/degree-programs/detail/robotics-cognition-intelligence-master-of-science-msc": {
    "program": "tum-rci",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "e872d21139781c7008adac94915172b8aaa9afc93d2d9deb08d66f2f2564eafb",
    "dates": [],
@@ -52,7 +52,7 @@
   },
   "https://campus.tum.de/": {
    "program": "tum-rci",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "10c98977b028ea4254a7ece111759453196a8a75e666c35f8db66779cd872a00",
    "dates": [],
@@ -63,16 +63,16 @@
   },
   "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5625/": {
    "program": "paderborn-ce",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "c7d640e01aaf96d29a7de15a88b20046007ff14d21bd800d3afd963cccb1edbf",
    "dates": [],
-   "status": "error",
+   "status": "ok",
    "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://www.uni-paderborn.de/en/studies/international-office/degree-students/application-for-admission-terms/application-deadlines": {
    "program": "paderborn-ce",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "706393038bd323334db4c9e1d22ca5f67984e797d733f064a81e4914fb8af430",
    "dates": [
@@ -82,7 +82,7 @@
   },
   "https://uni-freiburg.de/en/studies/degree-programmes/degree-programme/399/": {
    "program": "freiburg-ese",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "68a8b12fc91831c7089bd963aba27f3ac394d686140af3e0e8e4869883aa8cce",
    "dates": [],
@@ -92,7 +92,7 @@
   },
   "https://www.tu-chemnitz.de/etit/studium/stugang/index.php.en?page=m_es": {
    "program": "chemnitz-es",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "8438e1e33a0206e116254652ec9405816f1d4ccf4be9c4fc67fd8e1e3ccbbe45",
    "dates": [],
@@ -102,17 +102,17 @@
   },
   "https://www.tu-chemnitz.de/studierendenservice/studserv/bewerbung/bew_bamala.php.en": {
    "program": "chemnitz-es",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
-   "hash": "8689e5e9a992135ff981494ab03c9656cc3f8b96d98eed4184434991363df632",
+   "hash": "301788bbdbc221a9af1921ef34f05e0451a668f246ce1059b00636146d52e306",
    "dates": [],
    "status": "ok",
-   "lastChanged": "2026-12-04T03:23:39Z",
+   "lastChanged": "2026-12-05T10:58:00Z",
    "newDates": []
   },
   "https://www.kth.se/en/studies/master/embedded-systems": {
    "program": "kth-es",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "334df6d036e69d7b8de8388c6849a0cde85dd1b9f2f1e5ad376fb4fe90eac8bf",
    "dates": [],
@@ -123,15 +123,15 @@
   },
   "https://www.chalmers.se/en/education/find-masters-programme/embedded-electronic-system-design-msc/": {
    "program": "chalmers-eesd",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "status": "error",
    "error": "HTTP Error 404: Not Found"
   },
   "https://www.lunduniversity.lu.se/study/embedded-electronics-engineering-masters-programme-TAEEE": {
    "program": "lund-eee",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
-   "hash": "62fdb59a010a9c24c7c4aaf518336a6ebf22abfca68c1f3ab6331849d741d027",
+   "hash": "240196b8a9d5f21c11f4f3e4e8413e6cc289d545d6b8ea60033f23f3a33cd278",
    "dates": [
     "ing Dates Autumn Semester 2027 Apply by 15 January. Lund - Full time 100% Apply now Start 30 August 2027 30 Aug 2027 End 3 June 2029 3 Jun 2029",
     "n Semester 2027 Apply by 15 January. Lund - Full time 100% Apply now Start 30 August 2027 30 Aug 2027 End 3 June 2029 3 Jun 2029 Form Normal",
@@ -140,19 +140,19 @@
     "ld. Dates Autumn Semester 2027 Apply by 15 January. Lund - Full time 100% Apply now Start 30 August 2027 30 Aug 2027 End 3 June 2029 3 Jun 2029"
    ],
    "status": "ok",
-   "lastChanged": "2026-12-01T19:39:22Z",
+   "lastChanged": "2026-12-05T10:58:00Z",
    "newDates": [],
    "error": "<urlopen error [Errno 104] Connection reset by peer>"
   },
   "https://www.mastersportal.com/studies/394555/computer-and-embedded-systems-engineering.html": {
    "program": "delft-cese",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "status": "error",
    "error": "HTTP Error 403: Forbidden"
   },
   "https://www.utwente.nl/en/education/master/programmes/electrical-engineering/": {
    "program": "twente-ee",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "fd0bdc34616d40bc12ba161e2a341cd2aab9526cb0146b5c83f9bcf889f57bcd",
    "dates": [],
@@ -162,7 +162,7 @@
   },
   "https://www.utwente.nl/en/education/master/programmes/robotics/": {
    "program": "twente-rob",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "8d3736f7215b5572fa440114ad922fd4151a5c283741ec27c1c8c7ef3f116e70",
    "dates": [],
@@ -172,7 +172,7 @@
   },
   "https://www.tue.nl/en/education/graduate-school/master-embedded-systems": {
    "program": "tue-es",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "ee3ee0d4671b01abf1ec0cf1c7e8e9c5a5f82c22ef3a3dc6b48493e3b69a2def",
    "dates": [
@@ -187,7 +187,7 @@
   },
   "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/master-program/program/embedded-systems/country/india": {
    "program": "tue-es",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "616ee7bcd3024ecb44a9d8dd93c206a45d9a6ee5156d9b1a85fac804832a397e",
    "dates": [
@@ -199,7 +199,7 @@
   },
   "https://jemaro.ec-nantes.fr/": {
    "program": "jemaro",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "bd99c0b0e41e28a0571f8a9d4645eaed9add0d42ca7a6bcbe31c788042276d3e",
    "dates": [
@@ -215,21 +215,21 @@
   },
   "https://master-jemaro.ec-nantes.fr": {
    "program": "jemaro",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
-   "hash": "188f68832905e37f4e7fe3493a08ab6ad48019b1d40c527a97a3d9d5629f1150",
+   "hash": "8a259ec72a907ae9b18cc1ec548595f335a0d36255aeb8ef435eba5645137085",
    "dates": [
-    "e=\"aaa\" disabled=\"disabled\"> The registration process is closed. Current CET date & time: 04/12/2026 04:24 (C) JEMARO 2023. Contact us"
+    "e=\"aaa\" disabled=\"disabled\"> The registration process is closed. Current CET date & time: 05/12/2026 11:58 (C) JEMARO 2023. Contact us"
    ],
    "status": "ok",
-   "lastChanged": "2026-12-04T03:23:39Z",
+   "lastChanged": "2026-12-05T10:58:00Z",
    "newDates": [
-    "e=\"aaa\" disabled=\"disabled\"> The registration process is closed. Current CET date & time: 04/12/2026 04:24 (C) JEMARO 2023. Contact us"
+    "e=\"aaa\" disabled=\"disabled\"> The registration process is closed. Current CET date & time: 05/12/2026 11:58 (C) JEMARO 2023. Contact us"
    ]
   },
   "https://ense3.grenoble-inp.fr/en/study-at-ense3/master-tsi-mobile-autonomous-and-robotic-systems-mars": {
    "program": "grenoble-mars",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "6f42ebb41dc5731ea7904594da7fd1f3c8fcd3aab5ece5d6ec01f615b7511f86",
    "dates": [
@@ -242,13 +242,13 @@
   },
   "https://applicationform.grenoble-inp.fr": {
    "program": "grenoble-mars",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "status": "error",
    "error": "HTTP Error 403: Forbidden"
   },
   "https://centralelille.fr/": {
    "program": "centrale-lille",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "132bbf4c86cfe924e5096a1187e742e463e90454ce97a8a4c5f6fcff6b64f4d5",
    "dates": [],
@@ -258,7 +258,7 @@
   },
   "https://ssi-master.eu/": {
    "program": "ssi2",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-26T05:46:50Z",
    "hash": "c4ceae6ea624cba64fd5dc6447523b645cce99e71669664dbc4ed2925f3ba709",
    "dates": [],
@@ -269,7 +269,7 @@
   },
   "https://www.uni-luebeck.de/en/university-education/international/international-students/degree-programmes/application-deadlines.html": {
    "program": "luebeck-ras",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "41ad51a01af1b19215b75a3c3a6443c34e78e707d2fd69f9edb94310d2cba779",
    "dates": [],
@@ -277,7 +277,7 @@
   },
   "https://www2.uni-luebeck.de/en/study-program/technology/robotics-and-autonomous-systems/masters-degree-program-robotics-and-autonomous-systems/": {
    "program": "luebeck-ras",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "6b846ef88021f6174f46ddf5cb4557f7d6994c2313cb00d0b79170e2125f7439",
    "dates": [],
@@ -287,7 +287,7 @@
   },
   "https://etit.tu-dortmund.de/en/studies-and-teaching/degree-programs/master-ar/information-application-beginning-of-the-study-program-1/": {
    "program": "tudo-automation-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "223c31e60ada3e356333fea46f1f1d37699b06a674b4b765388ff7f72c18f1c7",
    "dates": [],
@@ -298,7 +298,7 @@
   },
   "https://etit.tu-dortmund.de/en/studies-and-teaching/degree-programs/master-ar-1/": {
    "program": "tudo-automation-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "535de26d1eaf61cd8fb099e5a182763e312fb9e7af1b3c220bb699616ef52305",
    "dates": [],
@@ -309,7 +309,7 @@
   },
   "https://www.h-brs.de/en/inf/admission-application-master-autonomous-systems": {
    "program": "hbrs-autonomous-systems",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "e789cd27d8639471b10b4d87a0bed97986a1e6ca5dfe7bafdd8cc94cc6b6ca31",
    "dates": [
@@ -322,7 +322,7 @@
   },
   "https://www.h-brs.de/en/inf/study/master/autonomous-systems": {
    "program": "hbrs-autonomous-systems",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "d788b92f069b70bc10c2b4476ec958c5b9350092b36ece7e39e04d4bce2a83f0",
    "dates": [
@@ -335,7 +335,7 @@
   },
   "https://www.hof-university.com/studying-at-hof-university/our-degree-programs/artificial-intelligence-and-robotics-msc.html": {
    "program": "hof-ai-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "6ad8068830d89e185d0e8c25b008488b492e798b093305479bebb89aaca444e3",
    "dates": [],
@@ -346,7 +346,7 @@
   },
   "https://www.hof-university.com/studying-at-hof-university/application-and-admission.html": {
    "program": "hof-ai-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "52f511be305e40d500358e6ab052a5fc97880e22e6a0633b5396117e7092ab75",
    "dates": [],
@@ -357,7 +357,7 @@
   },
   "https://www.th-deg.de/mro-m-en": {
    "program": "thd-robotics-meng",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "23d4819a1d7a4a096c38c98c183e28ee7332426f0de15c0ce708330a60e9eb1b",
    "dates": [],
@@ -368,7 +368,7 @@
   },
   "https://www.th-deg.de/en/apply": {
    "program": "thd-robotics-meng",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "c340c5e8a419ddd208700bac2ffaba0ee1fe9a32c855d324af1bf17e6fef3e28",
    "dates": [
@@ -381,21 +381,21 @@
   },
   "https://www.utn.de/en/study/ai-robotics-en/": {
    "program": "utn-ai-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
-   "hash": "cf525bd9915e8b1ff153c91fb57925aafc4c4503302b88dd8a69d43abb2ae462",
+   "hash": "66543c0db8b58976d2f19f9d4863dcdb4678c45660f5cfdbbc2bfbbb91486f2a",
    "dates": [
     "lish Application period To be announced Enrollment period To be announced Semester period October 1, 2026 until March 31, 2027 Course period Expe",
     "d To be announced Enrollment period To be announced Semester period October 1, 2026 until March 31, 2027 Course period Expected October 12, 2026",
     "be announced Semester period October 1, 2026 until March 31, 2027 Course period Expected October 12, 2026 until and including February 5, 2027 We"
    ],
    "status": "ok",
-   "lastChanged": "2026-11-19T10:33:01Z",
+   "lastChanged": "2026-12-05T10:58:00Z",
    "newDates": []
   },
   "https://www.utn.de/en/study/application-to-study/": {
    "program": "utn-ai-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "5f546a402105e98aa5a9c94c915b1fd0ba34ba5189ba3f5d73d81bf6f0084213",
    "dates": [],
@@ -405,7 +405,7 @@
   },
   "https://www.whz.de/english/study/incomings/courses-of-study/embedded-and-autonomous-systems-master/": {
    "program": "whz-embedded-autonomous",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "f13e5c2295b8aeb2072e9ddeb0164dad0bcdd7ee2758f3298fe3fa3939d8fd8c",
    "dates": [],
@@ -415,18 +415,18 @@
   },
   "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/ai-driven-mechatronics-and-robotics": {
    "program": "luh-ai-mechatronics-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
-   "hash": "ca75089965f3f914781be3068529087d131f7a334dbda4450d96e33fb786b722",
+   "hash": "a0c90e18857829bdfb0e7c5c5190a173bb28711bef84152accb28f8c0ef233ae",
    "dates": [],
    "status": "ok",
-   "lastChanged": "2026-11-24T12:44:47Z",
+   "lastChanged": "2026-12-05T10:58:00Z",
    "newDates": [],
    "error": "<urlopen error timed out>"
   },
   "https://www.hv.se/en/education/degree-programmes/master-in-robotics-and-automation-2-years-on-campus/": {
    "program": "hv-robotics-automation",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "23a29a7a3d0ab721bd9d82ea16f2269e9a5ccd7779e5ed9d1bfdd376a272e788",
    "dates": [
@@ -438,7 +438,7 @@
   },
   "https://www.umu.se/en/education/programmes/masters-programme-in-robotics-and-control/": {
    "program": "umu-robotics-control",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "a86ce15c2133652fd2d80aa8e1b5f6d89833034182c2c3f0b1d5f45669bf8674",
    "dates": [],
@@ -449,7 +449,7 @@
   },
   "https://www.hh.se/english/education/programmes/masters-programme-in-embedded-and-intelligent-systems---ai-iot-and-robotics.html": {
    "program": "hh-embedded-intelligent-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "2e5ab05393384ff3774cde7b6abe8a33b4b52e8b54f73dab145bb4a8c3aeb239",
    "dates": [],
@@ -460,7 +460,7 @@
   },
   "https://www.kth.se/en/studies/master/systems-control-robotics/entry-requirements-for-systems-control-and-robotics-1.8734": {
    "program": "kth-systems-control-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "status": "ok",
    "error": "<urlopen error [Errno 101] Network is unreachable>",
    "firstSeen": "2026-09-28T08:50:09Z",
@@ -471,13 +471,13 @@
   },
   "https://www.chalmers.se/en/education/find-masters-programme/systems-control-and-mechatronics-msc/": {
    "program": "chalmers-systems-control-mechatronics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "status": "error",
    "error": "HTTP Error 404: Not Found"
   },
   "https://www.oslomet.no/en/study/tkd/robotics-control": {
    "program": "oslomet-robotics-control",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "60287319ac91e2a8b282573fdc4578959769557a7c8bd238f5a8f49aa12ff1f8",
    "dates": [],
@@ -488,7 +488,7 @@
   },
   "https://www.oslomet.no/en/study/admission/admission-master": {
    "program": "oslomet-robotics-control",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "7976e57b66a1ae0b49c834828430a618632ba53069ea9ea2dcac7f9ab9f36558",
    "dates": [],
@@ -499,7 +499,7 @@
   },
   "https://usn.no/english/academics/find-programmes/master-of-science-it-and-automation": {
    "program": "usn-it-automation",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "2b4c7e127dba9b6fad11eb0de2d6fef0e217769eb8c25bfecf97165bb30007e2",
    "dates": [],
@@ -509,7 +509,7 @@
   },
   "https://www.uio.no/english/studies/programmes/informatics-robotics-master/programme-options/robotics/admission/": {
    "program": "uio-robotics-intelligent-systems",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "f3ea6b615d7819ee66587ec6673d1e7d9477568c38c1276a66dcf67c927f5a8a",
    "dates": [],
@@ -517,7 +517,7 @@
   },
   "https://www.ntnu.edu/studies/msmecaut/admission": {
    "program": "ntnu-mechatronics-automation",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "705cd66fd31f66a4541551118194c2f9f3d945244b4b750e20b8d7ba615c9000",
    "dates": [],
@@ -528,35 +528,35 @@
   },
   "https://www.ec-nantes.fr/study/masters/advanced-robotics": {
    "program": "centrale-nantes-advanced-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
-   "hash": "6ee88c33d7714a1476f3032c7534d986f58fd180d0229b5081456c797557cec4",
+   "hash": "e66167b614182356b6bcfcaa10f7fb6705376254835dd38a7091fa7fa879eac7",
    "dates": [
-    "73-1f6a-47eb-a389-2113b8a17cc3 @ec-nantes.fr) Applications for the 2027-28 intake open on 28 October 2026 About the programme The main objective",
+    "e7-0487-4696-80b6-77c4bb78f15e @ec-nantes.fr) Applications for the 2027-28 intake open on 28 October 2026 About the programme The main objective",
     "and the support I’ve received from its staff ...\" Published on March 25, 2017 Updated on November 9, 2026 Share : Facebook X Linkedin Admissions"
    ],
    "status": "ok",
-   "lastChanged": "2026-12-04T03:23:39Z",
+   "lastChanged": "2026-12-05T10:58:00Z",
    "newDates": [
-    "73-1f6a-47eb-a389-2113b8a17cc3 @ec-nantes.fr) Applications for the 2027-28 intake open on 28 October 2026 About the programme The main objective"
+    "e7-0487-4696-80b6-77c4bb78f15e @ec-nantes.fr) Applications for the 2027-28 intake open on 28 October 2026 About the programme The main objective"
    ]
   },
   "https://www.ec-nantes.fr/study/masters/master-of-science-msc-programmes-eligibility-and-applications": {
    "program": "centrale-nantes-advanced-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
-   "hash": "83c77f1917ae39e725779ea2f95286ee04668a75e8cfc059cc183b757d7a174d",
+   "hash": "7f2160b75a044bf6e3edaad8d69d750dbeb5b41b92e2a2cdea6745d198acc593",
    "dates": [
     "g, Control and Robotics, Civil Engineering: Applications for the 2027-28 intake open from 28 October 2026 Apply online on the eCandidat platform",
     "Apply online Apply on the eCandidat platform Applications for the 2027-28 intake open on 28 October 2026 Watch the video on how to apply Downloa"
    ],
    "status": "ok",
-   "lastChanged": "2026-12-04T03:23:39Z",
+   "lastChanged": "2026-12-05T10:58:00Z",
    "newDates": []
   },
   "https://www.universite-paris-saclay.fr/en/education/masters-degree/electrical-engineering/m1-international-track-electrical-engineering": {
    "program": "paris-saclay-m1-ee",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "223e07d89d6876f1d97c840165a63e8053c701dea89db1bd5c7efb633ef24967",
    "dates": [
@@ -572,7 +572,7 @@
   },
   "https://www.universite-paris-saclay.fr/en/education/masters-degree/electrical-engineering/m2-smart-aerospace-and-autonomous-systems": {
    "program": "paris-saclay-m2-saas",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "ebc3ed1cac9aa2b1aa92bd8c7fb2fa467a3193037df4e74fbaae9a8d7e929dfb",
    "dates": [
@@ -588,7 +588,7 @@
   },
   "https://www.tudelft.nl/en/education/programmes/masters/robotics/msc-robotics/admission-and-application": {
    "program": "tudelft-robotics",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "f13a0b7042cbbdc13605cf5e7c2657ef55b161bdcd87ee29b41c75e3c3ae90f5",
    "dates": [],
@@ -596,9 +596,9 @@
   },
   "https://www.rug.nl/masters/systems-and-control/?lang=en": {
    "program": "rug-systems-control",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
-   "hash": "07d1438bcbc8d2dd042f37d44cde6551faa7cafb71fc608d86e9c617f408eaa6",
+   "hash": "8e808caeb7b8770634dd3c9e0984184e745a4bc7351eac0c1dca7de40b2dc43a",
    "dates": [
     "ter programme. Application deadlines Type of student Deadline Start course Dutch students 01 May 2027 01 September 2027 27 November 2027 01 F",
     "e. Application deadlines Type of student Deadline Start course Dutch students 01 May 2027 01 September 2027 27 November 2027 01 February 2028 EU/EE",
@@ -610,12 +610,12 @@
     "s. Application deadlines Type of student Deadline Start course Dutch students 01 May 2027 01 September 2027 27 November 2027 01 February 2028 EU/EE"
    ],
    "status": "ok",
-   "lastChanged": "2026-11-28T10:41:23Z",
+   "lastChanged": "2026-12-05T10:58:00Z",
    "newDates": []
   },
   "https://masterschool.eitdigital.eu/autonomous-systems-and-intelligent-robots": {
    "program": "eit-ausir",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "b8403ad3ff85c68086312496402a0ad42dab84f7117a2ce1713e6bb1680276fb",
    "dates": [
@@ -628,7 +628,7 @@
   },
   "https://masterschool.eitdigital.eu/admissions": {
    "program": "eit-ausir",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "04104d21a4ee0df3be6ef5ae117ca0078f0a4dfa799ce953e70818726fc6b033",
    "dates": [
@@ -647,7 +647,7 @@
   },
   "https://www.master-mir.eu/": {
    "program": "em-mir",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "f93669db751bcf6711def7f2158669c55ddb044c05e90159cd93f8c0d04b1548",
    "dates": [],
@@ -658,7 +658,7 @@
   },
   "https://www.ntnu.edu/studies/msmir": {
    "program": "em-mir",
-   "lastChecked": "2026-12-04T03:23:39Z",
+   "lastChecked": "2026-12-05T10:58:00Z",
    "firstSeen": "2026-09-27T08:24:38Z",
    "hash": "09a2eb76f2e0152b7b23f8a6f47d82f80e0be1744d92bb674cfb82b1cf4ea564",
    "dates": [],
